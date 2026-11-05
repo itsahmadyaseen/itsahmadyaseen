@@ -1,42 +1,60 @@
-# 👋 Ahmad Yaseen
+  # 👋 Ahmad Yaseen
 
-**Rust backend engineer** — identity & applied cryptography. Axum · Tokio · WebAuthn · OIDC · Verifiable Credentials.
+  **Full stack software engineer building AI-powered SaaS products.**
 
----
+  TypeScript · React · Node.js · Nest.js · PostgreSQL · LLMs
 
-## What I work on
+  ---
 
-I build identity infrastructure at the intersection of Rust and European digital identity standards — issuance and presentation protocols, credential formats, and the trust plumbing underneath them.
+  ## What I build
 
-- **Credential issuance across multiple formats** — SD-JWT VC (with selective disclosure and holder key binding), JWT-VC, and ISO/IEC 18013-5 mdoc, behind a single issuance pipeline
-- **OID4VCI and OID4VP end to end** — credential offers, PAR/PKCE-protected authorization, token and credential endpoints, `request_uri` flows, DCQL queries, and `direct_post` responses
-- **Issuer trust validation** — DID resolution (`did:web`, `did:key`, `did:jwk`) and X.509 chain validation against EU Trusted Lists, with key rotation and automated JWKS publication
-- **Credential lifecycle** — revocation and suspension via both **StatusList2021** and the **IETF Token Status List**
-- **VC cryptography** — Ed25519 and ECDSA P-256 over JWS and COSE_Sign1, proof-of-possession JWTs, single-use `c_nonce`
+  I work across the stack, from web interfaces and APIs to real-time voice agents and LLM assistants. At Hitex Consulting, I work on two
+  private products:
 
----
+  - **AI voice agent platform:** a no-code studio to set up an AI agent and embed it on any website, with real-time voice, knowledge-base
+  answers, and handoff to a human.
+  - **AI team management workspace:** members, chats, tasks, and projects in one place, with an AI assistant that turns chats into tasks,
+  assigns them, sends morning targets, and answers questions about any project.
 
-## Standards I work in
+  That code is private, so the projects below are my public work.
 
-`OpenID4VCI` · `OpenID4VP` · `SIOPv2` · `SD-JWT VC (RFC 9901)` · `W3C VC (JSON-LD + JWT-VC)` · `ISO/IEC 18013-5 mdoc` · `DIF Presentation Exchange` · `DCQL` · `StatusList2021` · `IETF Token Status List` · `eIDAS 2.0 / EUDI ARF`
+  ---
 
----
+  ## Public projects
 
-## Open source
+  **[Exam Management](https://github.com/itsahmadyaseen/School-Management-System):** a full stack exam platform for teachers and students,
+  with PDF exam uploads, online submissions, automated results, attendance tracking, and role-based access. Built with Node.js, Express,
+  MongoDB, and React.
 
-**[oid4vc-rs](https://github.com/itsahmadyaseen/oid4vc-rs)** — a Rust OpenID4VCI issuer and OpenID4VP verifier built on Axum and Tokio. Six-crate workspace: credential offer, PAR/PKCE authorization, token endpoint with single-use `c_nonce`, credential endpoint, `request_uri` and `direct_post` flows, DCQL evaluation. SD-JWT VC with selective disclosure and holder key binding, COSE_Sign1 signing for ISO 18013-5 mdoc, and credential status over both StatusList2021 and the IETF Token Status List. Conformance testing against the OpenID Foundation suite under HAIP 1.0 is in progress — results go in the repo README as they land.
+  **[AI-Hireup](https://github.com/itsahmadyaseen/AI-Hireup):** a hiring platform with candidate, recruiter, and admin dashboards,
+  covering job posts, applications, and interviews. Built as a team project with Next.js, TypeScript, Prisma, and PostgreSQL.
 
-**[passkey-webauthn](https://github.com/itsahmadyaseen/passkey-webauthn)** — a FIDO2 / WebAuthn passkey authentication server in Rust. Both ceremonies end to end on `webauthn-rs`, credentials in PostgreSQL, server-side revocable sessions, and a single-use TTL-bounded ceremony store. The README documents what it deliberately doesn't do — attestation pinning, counter-regression policy, account recovery — and why.
+  ---
 
----
+  ## Tech
 
-## Tech
+  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+  ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square)
-![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+  **AI:**
 
----
+  ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
+  ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square)
+  ![LiveKit](https://img.shields.io/badge/LiveKit-000000?style=flat-square)
+  ![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square)
+  ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
 
-Open to remote work in digital identity. Based in India (UTC+5:30) — near-full overlap with CET.
+  ---
+
+  ## Contact
+
+  Open to full stack and AI product roles, including remote. Based in India (UTC+5:30).
+
+  [Email](mailto:itsahmadyaseen@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmad-yaseen-b64b80238)
